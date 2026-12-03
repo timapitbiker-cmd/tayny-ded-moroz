@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tayny-ded-moroz",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "keep_vars": true,
+  "assets": {"directory": "./assets", "binding": "ASSETS", "run_worker_first": true},
+  "d1_databases": [{"binding": "DB", "database_name": "ded-moroz", "database_id": "PASTE_D1_DATABASE_ID_HERE"}],
+  "triggers": {"crons": ["* * * * *"]}
+}
