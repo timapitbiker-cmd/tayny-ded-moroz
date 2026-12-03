@@ -6,6 +6,6 @@
   "workers_dev": true,
   "keep_vars": true,
   "assets": {"directory": "./assets", "binding": "ASSETS", "run_worker_first": true},
-  "d1_databases": [{"binding": "DB", "database_name": "ded-moroz", "database_id": "PASTE_D1_DATABASE_ID_HERE"}],
+  "d1_databases": [{"binding": "DB", "database_name": "ded-moroz", "database_id": "ac3d1dc3-9ee9-41cc-a5ce-767862bda98c"}],
   "triggers": {"crons": ["* * * * *"]}
 }
